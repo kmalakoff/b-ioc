@@ -1,6 +1,6 @@
 {
   "name": "b-ioc-js",
-  "version": "2.2.12",
+  "version": "2.2.13",
   "description": "A magic free, dirt simple IoC container for Javascript.",
   "keywords": [
     "require",
